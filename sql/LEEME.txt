@@ -1,0 +1,2 @@
+Acá van los scripts de la base en Supabase, en este orden:
+01_tablas.sql · 02_reglas.sql · 03_rls.sql · 04_auditoria.sql · 05_datos_demo.sql
